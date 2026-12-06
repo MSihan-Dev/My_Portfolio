@@ -15,6 +15,7 @@ import {
   FaEnvelope,
   FaPhoneAlt,
   FaMapMarkerAlt,
+  FaBriefcase,
 } from "react-icons/fa";
 import {
   SiMongodb,
@@ -81,12 +82,17 @@ export const stats = [
 ];
 
 export const about = [
-  "I am a Full-Stack Software Engineer with hands-on experience building and maintaining production web applications using the MERN stack, along with C#/.NET, Java and SQL.",
-  "I have delivered RESTful APIs, JWT authentication, role-based access control and database-driven features for clients and development teams, and I enjoy debugging, optimising performance and shipping clean, maintainable code.",
-  "I hold a BEng (Hons) in Software Engineering and I am looking for a Software Engineer / Full-Stack Developer role in Dubai, UAE.",
+  "Full-Stack Software Engineer with 3+ years of experience in software development, building, maintaining, and optimizing web and desktop applications. Skilled in the MERN stack (MongoDB, Express.js, React.js, and Node.js), C#/.NET, Java, JavaScript, and SQL databases.",
+  "Experienced in developing RESTful APIs, implementing authentication and role-based access control (RBAC), building responsive user interfaces, and designing database-driven applications.",
+  "Proficient in troubleshooting, debugging, performance optimization, and collaborating with development teams throughout the software development lifecycle (SDLC). ",
+  "Strong foundation in Object-Oriented Programming (OOP), MVC architecture, Git version control, and software engineering best practices.",
 ];
 
 export const highlights = [
+  {
+    icon: FaBriefcase,
+    title: "3+ Years of Experience",
+  },
   {
     icon: FaReact,
     title: "Modern Front-End",
