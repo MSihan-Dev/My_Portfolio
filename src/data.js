@@ -16,6 +16,7 @@ import {
   FaPhoneAlt,
   FaMapMarkerAlt,
   FaBriefcase,
+  FaAws,
 } from "react-icons/fa";
 import {
   SiMongodb,
@@ -32,6 +33,9 @@ import {
   SiJira,
   SiFastapi,
   SiCloudinary,
+  SiDocker,
+  SiGithubactions,
+  SiTypescript,
 } from "react-icons/si";
 import { RiOpenaiFill } from "react-icons/ri";
 import { TbBrandCSharp } from "react-icons/tb";
@@ -152,11 +156,16 @@ export const skillGroups = [
       { name: "Java", icon: FaJava },
       { name: "Python", icon: FaPython },
       { name: "PHP", icon: FaPhp },
+      { name: "TypeScript", icon: SiTypescript },
       { name: "Git", icon: FaGitAlt },
       { name: "GitHub", icon: FaGithub },
       { name: "Postman", icon: SiPostman },
       { name: "Jira", icon: SiJira },
       { name: "Cloudinary", icon: SiCloudinary },
+      { name: "Docker", icon: SiDocker },
+      { name: "AWS EC2", icon: FaAws },
+      { name: "CI/CD Pipelines", icon: SiGithubactions },
+
     ],
   },
 ];
@@ -174,20 +183,22 @@ export const experience = [
     ],
   },
   {
-    role: "Data Entry",
-    company: "Super Market",
-    period: "Jan 2024 – Dec 2024",
+    role: "Software Engineer (Full Stack)",
+    company: "Cherry InfoTech | Qatar",
+    period: "Jun 2023 – Dec 2024",
     points: [
-      "Maintained and updated product records, including product names, codes, prices, quantities, and other inventory details.",
-      "Entered and verified product information, pricing, MRP, barcode details, and stock records in the system.",
-      "Assisted with inventory updates, stock adjustments, product registration, and price changes.",
-      "Supported POS operations by ensuring accurate product and pricing information.",
+      "Developed full-stack web and desktop applications to client requirements using Node.js, .NET, and SQL databases.",
+      "Built RESTful APIs and database-driven features that connected front-end interfaces to backend services.",
+      "Implemented authentication systems and role-based access control (RBAC) to secure user data and restrict access by role.",
+      "Worked directly with clients to gather requirements, design solutions, and deliver production-ready applications.",
+      "Debugged and resolved technical issues, improving application performance and reliability.",
+      "Used Git for version control and followed maintainable coding practices across the software development lifecycle (SDLC).",
     ],
   },
   {
     role: "Freelance Software Developer",
     company: "Self-Employed",
-    period: "2023 – 2024",
+    period: "2023 – present",
     points: [
       "Delivered full-stack web and desktop applications using Node.js, .NET and SQL databases.",
       "Developed REST APIs, authentication systems, role-based access control and database-driven features.",
@@ -258,6 +269,7 @@ export const languages = [
   { name: "Tamil", level: "Native" },
   { name: "English", level: "Professional working proficiency" },
   { name: "Malayalam", level: "Basic" },
+  { name: "Arabic", level: "Basic" },
 ];
 
 export const contactItems = [
